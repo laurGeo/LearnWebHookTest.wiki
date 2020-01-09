@@ -10,3 +10,5 @@ Didnt work, now have updated the webhook
 and now?..
 
 Oh wait, it was supposed to give a 400. My bad
+
+Test the key
